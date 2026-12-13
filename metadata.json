@@ -1,0 +1,6 @@
+{
+  "name": "Lanternbound",
+  "description": "A cozy 3D fantasy diorama puzzle-platformer without jumping, inspired by Captain Toad: Treasure Tracker.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

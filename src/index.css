@@ -1,0 +1,86 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Fraunces", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  font-family: var(--font-sans);
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+canvas {
+  display: block;
+  touch-action: none;
+}
+
+/* Tactile Storybook Parchment Surface (handcrafted bevels, zero backdrop-blur) */
+.parchment-panel {
+  background: linear-gradient(180deg, #f7ecd2 0%, #ebd9b0 100%);
+  border: 2px solid #9e7332;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 252, 240, 0.85),
+    inset 0 0 0 3px rgba(173, 128, 57, 0.24),
+    0 10px 26px rgba(24, 15, 7, 0.42);
+}
+
+/* Carved Walnut Timber & Riveted Brass Frame */
+.timber-dock {
+  background: linear-gradient(180deg, #4b311e 0%, #342012 100%);
+  border: 2px solid #c7983e;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 224, 160, 0.3),
+    inset 0 -2px 0 rgba(20, 10, 4, 0.65),
+    0 12px 28px rgba(18, 10, 4, 0.55);
+}
+
+/* Tactile Stamped Gold Primary Button */
+.royal-gold-btn {
+  background: linear-gradient(180deg, #f7cd59 0%, #d99b26 100%);
+  border: 2px solid #754a10;
+  box-shadow:
+    inset 0 1.5px 0 rgba(255, 248, 214, 0.78),
+    0 3px 0 #5c390b,
+    0 8px 18px rgba(24, 14, 4, 0.4);
+}
+.royal-gold-btn:hover {
+  background: linear-gradient(180deg, #ffe07d 0%, #e6ab32 100%);
+}
+.royal-gold-btn:active {
+  transform: translateY(2px);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 248, 214, 0.5),
+    0 1px 0 #5c390b;
+}
+
+/* Carved Timber Secondary Button */
+.timber-btn {
+  background: linear-gradient(180deg, #5d3d26 0%, #432a19 100%);
+  border: 1.5px solid #b58638;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 225, 168, 0.24),
+    0 2px 0 #26150a;
+}
+.timber-btn:hover {
+  background: linear-gradient(180deg, #6e4a2f 0%, #523420 100%);
+}
+.timber-btn:active {
+  transform: translateY(1.5px);
+  box-shadow: 0 0.5px 0 #26150a;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
